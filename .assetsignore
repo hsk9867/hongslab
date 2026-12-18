@@ -8,3 +8,4 @@ cms.js
 migrations
 *.backup-*.html
 README.md
+dev
